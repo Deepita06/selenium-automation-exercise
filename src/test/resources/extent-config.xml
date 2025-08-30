@@ -1,0 +1,9 @@
+<extentreports>
+  <configuration>
+    <reportName>Automation Exercise Report</reportName>
+    <encoding>utf-8</encoding>
+    <protocol>HTTPS</protocol>
+    <timelineEnabled>true</timelineEnabled>
+    <autoCreateRelativePathMedia>true</autoCreateRelativePathMedia>
+  </configuration>
+</extentreports>

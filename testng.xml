@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="AutomationExercise Suite" verbose="1" parallel="false">
+  <listeners>
+    <listener class-name="automationExercise.listeners.TestListener"/>
+  </listeners>
+  <test name="E2E Checkout Test">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="automationExercise.tests.E2ECheckoutTest"/>
+    </classes>
+  </test>
+</suite>
+	
